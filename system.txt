@@ -1,0 +1,531 @@
+# Design System — Landing Page “AI Mental Health Assessment”
+
+## 1. Vision du Design
+
+### Objectif
+
+Créer une interface :
+
+* moderne
+* minimaliste
+* douce visuellement
+* futuriste mais rassurante
+* orientée bien-être mental et IA
+
+Le design mélange :
+
+* formes organiques
+* grands espaces vides
+* couleurs pastel chaleureuses
+* typographie bold minimaliste
+* effets glassmorphism / soft UI
+
+---
+
+# 2. Palette de Couleurs
+
+## Couleurs Principales
+
+| Nom         | Couleur   | Usage                             |
+| ----------- | --------- | --------------------------------- |
+| Soft Orange | `#F68B5E` | élément principal / sphère        |
+| Olive Green | `#A5BA67` | accent principal / CTA secondaire |
+| Dark Brown  | `#4B2F21` | titres                            |
+| Warm White  | `#F4F1EF` | fond principal                    |
+| Light Beige | `#D8CECA` | formes de fond                    |
+| Border Gray | `#D5D0CC` | contours subtils                  |
+
+---
+
+## Dégradés
+
+### Sphère Orange
+
+```css
+background: radial-gradient(
+circle at 30% 30%,
+#FFA176,
+#F68B5E 60%,
+#D96D45
+);
+```
+
+### Glow arrière
+
+```css
+background: radial-gradient(
+circle,
+rgba(246,139,94,0.45),
+transparent 70%
+);
+```
+
+---
+
+# 3. Typographie
+
+## Police Recommandée
+
+### Primaire
+
+```txt
+Poppins
+```
+
+Alternative :
+
+```txt
+Manrope
+Satoshi
+Outfit
+```
+
+---
+
+## Hiérarchie Typographique
+
+### Hero Title
+
+```css
+font-size: 82px;
+font-weight: 700;
+line-height: 0.95;
+letter-spacing: -3px;
+```
+
+### Navigation
+
+```css
+font-size: 15px;
+font-weight: 500;
+```
+
+### Description
+
+```css
+font-size: 18px;
+font-weight: 400;
+line-height: 1.7;
+```
+
+### Boutons
+
+```css
+font-size: 15px;
+font-weight: 600;
+```
+
+---
+
+# 4. Structure Layout
+
+## Canvas Principal
+
+```css
+max-width: 1440px;
+height: 100vh;
+padding: 24px;
+border-radius: 32px;
+overflow: hidden;
+position: relative;
+background: #F4F1EF;
+```
+
+---
+
+# 5. Composition Générale
+
+## Structure
+
+La page est divisée en :
+
+* Header flottant
+* Hero section split-screen
+* Décorations abstraites
+
+---
+
+## Grille
+
+```css
+display: grid;
+grid-template-columns: 1fr 1fr;
+align-items: center;
+```
+
+---
+
+# 6. Header
+
+## Style
+
+Header ultra minimal :
+
+* transparent
+* flottant
+* espacé
+* éléments petits et propres
+
+---
+
+## Structure
+
+### Gauche
+
+* logo rond
+* menu navigation
+
+### Droite
+
+* bouton signup vert
+* bouton login orange
+
+---
+
+## Spacing
+
+```css
+height: 80px;
+padding: 0 24px;
+```
+
+---
+
+# 7. Logo
+
+## Style
+
+Logo :
+
+* cercle blanc
+* icône organique marron
+* ombre légère
+
+```css
+width: 56px;
+height: 56px;
+border-radius: 50%;
+background: white;
+box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+```
+
+---
+
+# 8. Navigation
+
+## Style
+
+Navigation légère :
+
+* petits textes
+* beaucoup d'espace
+* hover subtil
+
+```css
+gap: 42px;
+color: #4B2F21;
+```
+
+---
+
+## Hover
+
+```css
+transition: 0.3s ease;
+
+:hover{
+opacity:0.7;
+}
+```
+
+---
+
+# 9. Boutons
+
+# Bouton Signup
+
+## Style
+
+```css
+background: #A5BA67;
+color: white;
+border-radius: 999px;
+padding: 18px 34px;
+```
+
+## Comportement
+
+* hover légèrement plus foncé
+* animation scale légère
+
+---
+
+# Bouton Login
+
+```css
+background: #F68B5E;
+color: white;
+border-radius: 999px;
+padding: 18px 30px;
+```
+
+---
+
+# 10. Hero Left
+
+## Élément principal
+
+Une immense sphère abstraite :
+
+* volumétrique
+* douce
+* légèrement floue
+* ombrage réaliste
+
+---
+
+## Taille
+
+```css
+width: 560px;
+height: 560px;
+border-radius: 50%;
+```
+
+---
+
+## Effets
+
+```css
+filter: blur(0.3px);
+
+box-shadow:
+inset -30px -30px 60px rgba(0,0,0,0.12),
+inset 30px 30px 60px rgba(255,255,255,0.15),
+0 30px 60px rgba(0,0,0,0.12);
+```
+
+---
+
+# 11. Hero Right
+
+## Contenu
+
+* Gros titre
+* Mot accentué en vert
+* Texte descriptif
+* élément décoratif souligné
+
+---
+
+## Structure Typographique
+
+### Ligne 1
+
+```txt
+AI Mental
+```
+
+### Ligne 2
+
+```txt
+Health
+```
+
+### Ligne 3 Accent
+
+```txt
+Asesment
+```
+
+---
+
+# 12. Accent “Assessment”
+
+## Style
+
+Le mot vert :
+
+* très bold
+* plus lumineux
+* élément clé visuel
+
+```css
+color: #A5BA67;
+```
+
+---
+
+## Soulignement organique
+
+Créer une courbe floue derrière le mot.
+
+```css
+position:absolute;
+border: 6px solid rgba(165,186,103,0.25);
+border-radius: 50%;
+transform: rotate(-4deg);
+```
+
+---
+
+# 13. Fond Abstrait
+
+## Forme diagonale
+
+Une grande forme beige traverse le haut.
+
+```css
+clip-path: polygon(0 0,100% 0,65% 100%,0 100%);
+background:#D8CECA;
+```
+
+---
+
+## Ligne blanche diagonale
+
+```css
+height:4px;
+background:rgba(255,255,255,0.7);
+filter: blur(1px);
+```
+
+---
+
+# 14. Bouton “Try Demo”
+
+## Style
+
+Bouton outline minimal :
+
+* petit
+* discret
+* flottant en bas à gauche
+
+```css
+border:1px solid #4B2F21;
+background:transparent;
+border-radius:999px;
+padding:16px 28px;
+```
+
+---
+
+# 15. Shadows & Depth
+
+## Philosophie
+
+Les ombres doivent être :
+
+* diffuses
+* larges
+* naturelles
+* jamais dures
+
+---
+
+## Exemple
+
+```css
+box-shadow:
+0 10px 40px rgba(0,0,0,0.08);
+```
+
+---
+
+# 16. Animations
+
+## Recommandées
+
+### Sphere Float
+
+```css
+animation: float 6s ease-in-out infinite;
+```
+
+### Hover Buttons
+
+```css
+transform: translateY(-2px);
+```
+
+### Fade Hero
+
+```css
+opacity:0 → 1;
+transform: translateY(20px);
+```
+
+---
+
+# 17. Responsive Mobile
+
+## Mobile Layout
+
+Passer en :
+
+```css
+grid-template-columns: 1fr;
+```
+
+---
+
+## Ordre
+
+1. Header
+2. Texte hero
+3. Sphere
+4. CTA
+
+---
+
+## Ajustements
+
+### Hero Title
+
+```css
+font-size: 52px;
+```
+
+### Sphere
+
+```css
+width: 320px;
+height: 320px;
+```
+
+---
+
+# 18. Direction Artistique
+
+## Inspirations
+
+Le design mélange :
+
+* Apple UI
+* Linear
+* Humane AI
+* Calm wellness apps
+* Soft futurism
+* Neo minimalism
+
+---
+
+# 19. Ambiance Émotionnelle
+
+Le design doit transmettre :
+
+* confiance
+* calme
+* intelligence
+* futur positif
+* sérénité
+* innovation humaine
+
+---
+
+# 20. Prompt IA de Reproduction
+
+```txt
+Create a premium futuristic AI wellness landing page with soft neumorphism and minimalistic aesthetics. Use a warm off-white background, olive green accent colors, and soft orange gradients. The hero section must contain a giant realistic abstract orange sphere with cinematic lighting and blur shadows. Use bold typography similar to Poppins/Manrope with oversized titles aligned right. Add organic curved shapes in the background with soft beige colors. Buttons should be rounded pill-shaped with soft shadows. The overall design should feel calm, futuristic, elegant, and wellness-oriented like Apple meets mental health AI.
+```
